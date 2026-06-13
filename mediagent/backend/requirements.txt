@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pdfplumber
+pytesseract
+Pillow
+python-multipart
+httpx
+python-dotenv
+pydantic-settings
+aiosqlite
